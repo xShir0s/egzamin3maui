@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="egzamin3.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                HorizontalOptions="Center"
+                WidthRequest="279"
+                Text="Właściwości Czcionki"
+                BackgroundColor="#558B2F"
+                FontSize="20"
+                TextColor="White"
+                />
+            <Label
+                x:Name="fontSize"
+                Text="Rozmiar:"
+                />
+            <Slider
+                x:Name="fontSlider"
+                Maximum="40"
+                Minimum="0"
+                ValueChanged="SliderValue"
+                
+                />
+            <Label
+                x:Name="languageText"
+                Text="Dzień Dobry"
+                
+                />
+            <Button
+                Clicked="LanguageChange"
+                WidthRequest="69"
+                CornerRadius="0"
+                BackgroundColor="#558B2F"
+                Text=">>"
+                />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
